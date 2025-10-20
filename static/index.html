@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>WebSocket + WASM Demo</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="container">
+        <h1>WebSocket + WebAssembly Demo</h1>
+        
+        <div class="section">
+            <h2>WebSocket Test</h2>
+            <input type="text" id="messageInput" placeholder="Type a message">
+            <button id="sendBtn">Send</button>
+            <div id="messages"></div>
+        </div>
+
+        <div class="section">
+            <h2>WebAssembly Test</h2>
+            <button id="wasmBtn">Run WASM Function</button>
+            <div id="wasmResult"></div>
+        </div>
+    </div>
+
+    <script type="module" src="script.js"></script>
+</body>
+</html>

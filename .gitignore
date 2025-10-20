@@ -1,1 +1,5 @@
 /target
+wasm/target/
+wasm/pkg/
+static/pkg/
+.claude/
